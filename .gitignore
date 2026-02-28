@@ -126,5 +126,5 @@ compile_commands.json
 
 # ignore everything except our keyboards
 keyboards/*
+!keyboards/readme.md
 !keyboards/allan
-
